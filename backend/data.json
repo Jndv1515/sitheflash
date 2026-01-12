@@ -1,0 +1,40 @@
+{
+  "stacks": [
+    {
+      "_id": "1768230488440",
+      "name": "jdud",
+      "cards": [
+        {
+          "_id": "1768231768512",
+          "front": "nsidbd",
+          "back": "neisbd"
+        },
+        {
+          "_id": "1768231771380",
+          "front": "baby",
+          "back": "h"
+        },
+        {
+          "_id": "1768231774593",
+          "front": "hs",
+          "back": "beu"
+        }
+      ]
+    },
+    {
+      "_id": "1768230491832",
+      "name": "haushs",
+      "cards": []
+    },
+    {
+      "_id": "1768230494848",
+      "name": "bsyehe",
+      "cards": []
+    },
+    {
+      "_id": "1768230499511",
+      "name": "bsusbheru",
+      "cards": []
+    }
+  ]
+}
